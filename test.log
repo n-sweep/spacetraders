@@ -1,0 +1,186 @@
+INFO:root:requesting https://api.spacetraders.io/v2/systems
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): api.spacetraders.io:443
+DEBUG:urllib3.connectionpool:https://api.spacetraders.io:443 "GET /v2/systems HTTP/11" 200 19888
+INFO:requesting https://api.spacetraders.io/v2/systems
+INFO:requesting https://api.spacetraders.io/v2/systems
+INFO:Requesting https://api.spacetraders.io/v2/factions
+INFO:Requesting https://api.spacetraders.io/v2/factions
+INFO:Requesting https://api.spacetraders.io/v2/factions
+ERROR:SpaceTraders Error: {'message': 'Request could not be processed due to an invalid payload.', 'code': 422, 'data': {'limit': ['The limit may not be greater than 20.']}}
+INFO:Requesting https://api.spacetraders.io/v2/factions
+INFO:Requesting https://api.spacetraders.io/v2/factions
+INFO:Requesting https://api.spacetraders.io/v2/factions
+INFO:Requesting https://api.spacetraders.io/v2/traits
+ERROR:SpaceTraders Error: {'message': 'This route does not exist. Did you send the correct method or path? Check your request for typos: GET /traits', 'code': 404, 'data': {'method': 'GET', 'path': '/traits'}}
+INFO:SELECT token FROM agents WHERE symbol == "DR-MOBUTU"
+INFO:SELECT token FROM agents WHERE symbol == "DR-MOBUTU"
+INFO:Requesting https://api.spacetraders.io/v2/my/agent
+INFO:SELECT token FROM agents WHERE symbol == "None"
+INFO:SELECT token FROM agents WHERE symbol == "DR-MOBUTU"
+INFO:Requesting https://api.spacetraders.io/v2/my/agent
+ERROR:SpaceTraders Error: {'message': 'This route does not exist. Did you send the correct method or path? Check your request for typos: POST /my/agent', 'code': 404, 'data': {'method': 'POST', 'path': '/my/agent'}}
+INFO:Requesting https://api.spacetraders.io/v2/my/agent
+INFO:Requesting https://api.spacetraders.io/v2/factions
+INFO:Requesting https://api.spacetraders.io/v2/factions
+INFO:SELECT token FROM agents WHERE symbol == "DR-MOBUTU"
+INFO:Requesting https://api.spacetraders.io/v2/factions
+INFO:SELECT token FROM agents WHERE symbol == "DR-MOBUTU"
+INFO:Requesting https://api.spacetraders.io/v2/factions
+INFO:SELECT token FROM agents WHERE symbol == "DR-MOBUTU"
+INFO:Requesting https://api.spacetraders.io/v2/factions
+INFO:SELECT token FROM agents WHERE symbol == "DR-MOBUTU"
+INFO:Requesting https://api.spacetraders.io/v2/factions
+INFO:Requesting https://api.spacetraders.io/v2/my/agent
+ERROR:SpaceTraders Error: {'code': 4109, 'message': 'Failed to parse token. Token version does not match the server. Server resets happen on a weekly to bi-weekly frequency during alpha. After a reset, you should re-register your agent. Expected: v2.3.0, Actual: v2.2.0', 'data': {'expected': 'v2.3.0', 'actual': 'v2.2.0'}, 'requestId': '0196fd79-3ad5-7532-b940-bb67aee33665'}
+INFO:Requesting https://api.spacetraders.io/v2/factions
+INFO:Requesting https://api.spacetraders.io/v2/factions
+INFO:Requesting https://api.spacetraders.io/v2/register
+INFO:Requesting https://api.spacetraders.io/v2/my/agent
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1-MZ4/waypoints/X1-MZ4-A1
+INFO:Requesting https://api.spacetraders.io/v2/my/agent
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1-MZ4/waypoints/X1-MZ4-A1
+INFO:Requesting https://api.spacetraders.io/v2/my/contracts
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1-MZ4/waypoints
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1-MZ4/waypoints
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1-MZ4
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1-MZ4
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1-MZ4/waypoints
+INFO:Requesting https://api.spacetraders.io/v2/systems
+INFO:Requesting https://api.spacetraders.io/v2/systems
+INFO:Requesting https://api.spacetraders.io/v2/my/agent
+INFO:Requesting https://api.spacetraders.io/v2/systems
+INFO:Requesting https://api.spacetraders.io/v2/systems
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1-MZ4-A1
+ERROR:SpaceTraders Error: {'message': 'System X1-MZ4-A1 not found.', 'code': 404}
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1-MZ4
+INFO:Requesting https://api.spacetraders.io/v2/my/ships
+INFO:Requesting https://api.spacetraders.io/v2/my/agent
+INFO:Requesting https://api.spacetraders.io/v2/my/agent
+INFO:Requesting https://api.spacetraders.io/v2/my/agent
+INFO:Requesting https://api.spacetraders.io/v2/my/agent
+INFO:Requesting https://api.spacetraders.io/v2/my/ships
+INFO:Requesting https://api.spacetraders.io/v2/my/agent
+INFO:Requesting https://api.spacetraders.io/v2/my/ships
+INFO:Requesting https://api.spacetraders.io/v2/my/ships
+INFO:Requesting https://api.spacetraders.io/v2/my/agent
+INFO:Requesting https://api.spacetraders.io/v2/my/ships
+INFO:Requesting https://api.spacetraders.io/v2/my/ships
+INFO:Requesting https://api.spacetraders.io/v2/my/ships
+INFO:Requesting https://api.spacetraders.io/v2/my/ships
+INFO:Requesting https://api.spacetraders.io/v2/my/agent
+INFO:Requesting https://api.spacetraders.io/v2/my/agent
+INFO:Requesting https://api.spacetraders.io/v2/my/ships
+INFO:Requesting https://api.spacetraders.io/v2/my/ships
+INFO:Requesting https://api.spacetraders.io/v2/my/agent
+INFO:Requesting https://api.spacetraders.io/v2/my/ships
+INFO:Requesting https://api.spacetraders.io/v2/my/ships
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1-MZ4-A1/waypoints
+ERROR:SpaceTraders Error: {'message': 'System X1-MZ4-A1 not found.', 'code': 404}
+INFO:Requesting https://api.spacetraders.io/v2/my/agent
+INFO:Requesting https://api.spacetraders.io/v2/my/ships
+INFO:Requesting https://api.spacetraders.io/v2/my/agent
+INFO:Requesting https://api.spacetraders.io/v2/my/ships
+INFO:Requesting https://api.spacetraders.io/v2/my/agent
+INFO:Requesting https://api.spacetraders.io/v2/my/ships
+INFO:Requesting https://api.spacetraders.io/v2/my/agent
+INFO:Requesting https://api.spacetraders.io/v2/my/ships
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1/waypoints/X1-MZ4-A1
+ERROR:SpaceTraders Error: {'message': 'System X1 not found.', 'code': 404}
+INFO:Requesting https://api.spacetraders.io/v2/my/agent
+INFO:Requesting https://api.spacetraders.io/v2/my/ships
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1/waypoints/X1-MZ4-A1
+ERROR:SpaceTraders Error: {'message': 'System X1 not found.', 'code': 404}
+INFO:Requesting https://api.spacetraders.io/v2/my/agent
+INFO:Requesting https://api.spacetraders.io/v2/my/ships
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1/waypoints/X1-MZ4-A1
+ERROR:SpaceTraders Error: {'message': 'System X1 not found.', 'code': 404}
+INFO:Requesting https://api.spacetraders.io/v2/my/agent
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1/waypoints/X1-MZ4-A1
+ERROR:SpaceTraders Error: {'message': 'System X1 not found.', 'code': 404}
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1/waypoints/X1-MZ4-A1
+ERROR:SpaceTraders Error: {'message': 'System X1 not found.', 'code': 404}
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1MZ4/waypoints/X1-MZ4-A1
+ERROR:SpaceTraders Error: {'message': 'System X1MZ4 not found.', 'code': 404}
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1-MZ4-A1/waypoints
+ERROR:SpaceTraders Error: {'message': 'System X1-MZ4-A1 not found.', 'code': 404}
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1-MZ4/waypoints/X1-MZ4-A1
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1/waypoints/X1-MZ4-A1
+ERROR:SpaceTraders Error: {'message': 'System X1 not found.', 'code': 404}
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1-MZ4/waypoints/X1-MZ4-A1
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1-MZ4/waypoints/X1-MZ4-A1
+INFO:Requesting https://api.spacetraders.io/v2/my/agent
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1-MZ4/waypoints/X1-MZ4-A1
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1-MZ4/waypoints
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1-MZ4/waypoints
+INFO:Requesting https://api.spacetraders.io/v2/my/agent
+ERROR:SpaceTraders Error: {'code': 4113, 'message': 'Failed to parse token. Token reset_date does not match the server. Server resets happen on a weekly to bi-weekly frequency during alpha. After a reset, you should re-register your agent. Expected: 2025-06-01, Actual: 2025-05-18', 'data': {'expected': '2025-06-01', 'actual': '2025-05-18'}, 'requestId': '019745ba-2757-7565-8ee0-0b62f49d2f7e'}
+INFO:Requesting https://api.spacetraders.io/v2/my/agent
+ERROR:SpaceTraders Error: {'code': 4113, 'message': 'Failed to parse token. Token reset_date does not match the server. Server resets happen on a weekly to bi-weekly frequency during alpha. After a reset, you should re-register your agent. Expected: 2025-06-01, Actual: 2025-05-18', 'data': {'expected': '2025-06-01', 'actual': '2025-05-18'}, 'requestId': '019746b5-9627-75c6-aeed-350ee55a0c8c'}
+INFO:Requesting https://api.spacetraders.io/v2/my/agent
+ERROR:SpaceTraders Error: {'code': 4113, 'message': 'Failed to parse token. Token reset_date does not match the server. Server resets happen on a weekly to bi-weekly frequency during alpha. After a reset, you should re-register your agent. Expected: 2025-06-01, Actual: 2025-05-18', 'data': {'expected': '2025-06-01', 'actual': '2025-05-18'}, 'requestId': '019746bb-22ae-755f-ad3e-8b69346fea7e'}
+INFO:Requesting https://api.spacetraders.io/v2/my/agent
+ERROR:SpaceTraders Error: {'code': 4113, 'message': 'Failed to parse token. Token reset_date does not match the server. Server resets happen on a weekly to bi-weekly frequency during alpha. After a reset, you should re-register your agent. Expected: 2025-06-01, Actual: 2025-05-18', 'data': {'expected': '2025-06-01', 'actual': '2025-05-18'}, 'requestId': '019746bb-68e6-75ae-b513-4b4d6e375acc'}
+INFO:Requesting https://api.spacetraders.io/v2/my/agent
+ERROR:SpaceTraders Error: {'code': 4113, 'message': 'Failed to parse token. Token reset_date does not match the server. Server resets happen on a weekly to bi-weekly frequency during alpha. After a reset, you should re-register your agent. Expected: 2025-06-01, Actual: 2025-05-18', 'data': {'expected': '2025-06-01', 'actual': '2025-05-18'}, 'requestId': '019746bf-76df-7532-9dea-cb198953317b'}
+INFO:Requesting https://api.spacetraders.io/v2/my/agent
+ERROR:SpaceTraders Error: {'code': 4113, 'message': 'Failed to parse token. Token reset_date does not match the server. Server resets happen on a weekly to bi-weekly frequency during alpha. After a reset, you should re-register your agent. Expected: 2025-06-01, Actual: 2025-05-18', 'data': {'expected': '2025-06-01', 'actual': '2025-05-18'}, 'requestId': '019746bf-e12b-77ca-8486-bf98b8e1a192'}
+INFO:Requesting https://api.spacetraders.io/v2/my/agent
+ERROR:SpaceTraders Error: {'code': 4113, 'message': 'Failed to parse token. Token reset_date does not match the server. Server resets happen on a weekly to bi-weekly frequency during alpha. After a reset, you should re-register your agent. Expected: 2025-06-01, Actual: 2025-05-18', 'data': {'expected': '2025-06-01', 'actual': '2025-05-18'}, 'requestId': '019746c0-3b26-7271-9e13-2d6795d2a884'}
+INFO:server reset, re-registering...
+INFO:Requesting https://api.spacetraders.io/v2/my/agent
+ERROR:SpaceTraders Error: {'code': 4113, 'message': 'Failed to parse token. Token reset_date does not match the server. Server resets happen on a weekly to bi-weekly frequency during alpha. After a reset, you should re-register your agent. Expected: 2025-06-01, Actual: 2025-05-18', 'data': {'expected': '2025-06-01', 'actual': '2025-05-18'}, 'requestId': '019746c1-6aae-7236-b9b6-9a7d02670007'}
+INFO:server reset, re-registering...
+INFO:Requesting https://api.spacetraders.io/v2/my/agent
+ERROR:SpaceTraders Error: {'code': 4113, 'message': 'Failed to parse token. Token reset_date does not match the server. Server resets happen on a weekly to bi-weekly frequency during alpha. After a reset, you should re-register your agent. Expected: 2025-06-01, Actual: 2025-05-18', 'data': {'expected': '2025-06-01', 'actual': '2025-05-18'}, 'requestId': '019746c3-f948-77c8-96cb-b24f48b71525'}
+INFO:server reset, re-registering...
+INFO:Requesting https://api.spacetraders.io/v2/my/agent
+ERROR:SpaceTraders Error: {'code': 4113, 'message': 'Failed to parse token. Token reset_date does not match the server. Server resets happen on a weekly to bi-weekly frequency during alpha. After a reset, you should re-register your agent. Expected: 2025-06-01, Actual: 2025-05-18', 'data': {'expected': '2025-06-01', 'actual': '2025-05-18'}, 'requestId': '019746c6-b4a5-70df-af82-f413db9e2650'}
+INFO:server reset, re-registering...
+INFO:Requesting https://api.spacetraders.io/v2/register
+INFO:symbol provided: DR_MOBUTU
+INFO:symbol provided: DR_MOBUTU
+INFO:Requesting https://api.spacetraders.io/v2/my/agent
+INFO:symbol provided: DR_MOBUTU
+INFO:Requesting https://api.spacetraders.io/v2/my/agent
+ERROR:SpaceTraders Error: {'code': 4113, 'message': 'Failed to parse token. Token reset_date does not match the server. Server resets happen on a weekly to bi-weekly frequency during alpha. After a reset, you should re-register your agent. Expected: 2025-06-08, Actual: 2025-06-01', 'data': {'expected': '2025-06-08', 'actual': '2025-06-01'}, 'requestId': '01974fa5-ef67-7186-80eb-12f6bcde4645'}
+INFO:server reset, re-registering...
+INFO:registering new agent: DR_MOBUTU
+INFO:Requesting https://api.spacetraders.io/v2/register
+INFO:registration successful
+INFO:symbol provided: DR_MOBUTU
+INFO:Requesting https://api.spacetraders.io/v2/my/agent
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1-MH3/waypoints/X1-MH3-A1
+INFO:Requesting https://api.spacetraders.io/v2/my/ships
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1-MH3/waypoints
+INFO:Requesting https://api.spacetraders.io/v2/my/contracts
+INFO:Requesting https://api.spacetraders.io/v2/my/ships
+INFO:Requesting https://api.spacetraders.io/v2/my/ships
+INFO:symbol provided: DR_MOBUTU
+INFO:Requesting https://api.spacetraders.io/v2/my/agent
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1-MH3/waypoints
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1-MH3/waypoints
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1-MH3/waypoints
+INFO:Requesting https://api.spacetraders.io/v2/systems
+INFO:Requesting https://api.spacetraders.io/v2/systems
+INFO:Requesting https://api.spacetraders.io/v2/systems
+INFO:Requesting https://api.spacetraders.io/v2/systems
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1-YS82/waypoints
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1-YS82/waypoints
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1-MH3/waypoints
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1-MH3/waypoints
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1-YS82/waypoints
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1-YS82/waypoints
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1-YS82/waypoints
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1-HN88/waypoints
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1-TV52/waypoints
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1-RT17/waypoints
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1-KY34/waypoints
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1-MR34/waypoints
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1-SQ44/waypoints
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1-ZX44/waypoints
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1-GA8/waypoints
+INFO:Requesting https://api.spacetraders.io/v2/systems/X1-SK21/waypoints
+INFO:Requesting https://api.spacetraders.io/v2/my/ships
+INFO:Requesting https://api.spacetraders.io/v2/my/ships
+ERROR:Task was destroyed but it is pending!
+task: <Task pending name='Task-2' coro=<Kernel.poll_control_queue() running at /nix/store/60p94217ghkgh0q41s7j4am1faf1cvzk-venv/lib/python3.13/site-packages/ipykernel/kernelbase.py:304> wait_for=<Future finished result=[<zmq.Frame(b'...8-c4e'...33B)>, <zmq.Frame(b'<IDS|MSG>')>, <zmq.Frame(b'...f63ca'...64B)>, <zmq.Frame(b'...": "'...211B)>, <zmq.Frame(b'{}')>, <zmq.Frame(b'{}')>, ...]> cb=[_chain_future.<locals>._call_set_state() at /nix/store/2mab9iiwhcqwk75qwvp3zv0bvbiaq6cs-python3-3.13.3/lib/python3.13/asyncio/futures.py:391]>
